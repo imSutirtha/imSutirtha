@@ -32,11 +32,11 @@
 
 ## 💼 Experience Snapshot
 
-| Role | Organization | Period | Key Impact |
+| Role | Period | Key Impact |
 | :--- | :--- | :---: | :--- |
-| **Software Design Engineer** | **ResearchRoma Analytics Pvt. Ltd.** | `Jan 2025 – Oct 2026` | Led QA & release readiness for **RomaScript**; built & refined [`romascript.com`](https://romascript.com) via AI-assisted workflows; built a **Hybrid Attendance Tool**; mentored **4+ developers** & drove Jira sprint delivery. |
-| **Android Developer** | **Trackbee Data Solution Pvt. Ltd.** | `Nov 2022 – Dec 2024` | Owned end-to-end Android lifecycle for [**Food Price Survey**](https://play.google.com/store/apps/details?id=com.trackbee.foodpricesurvey) (5,000+ daily records); maintained [**TrackBee Survey Tool**](https://play.google.com/store/apps/details?id=com.trackbee&hl=en_IN) (5K+ downloads); resolved OS/camera permission issues & shipped production hotfixes. |
-| **Software Developer Intern** | **Trackbee Data Solution Pvt. Ltd.** | `May 2022 – Oct 2022` | Implemented native Android features in Java and supported debugging, testing, and release workflows. |
+| **Software Design Engineer** | `Jan 2025 – Oct 2026` | Led QA & release readiness for **RomaScript**; built & refined [`romascript.com`](https://romascript.com) via AI-assisted workflows; built a **Hybrid Attendance Tool**; mentored **4+ developers** & drove Jira sprint delivery. |
+| **Android Developer** | `Nov 2022 – Dec 2024` | Owned end-to-end Android lifecycle for [**Food Price Survey**](https://play.google.com/store/apps/details?id=com.trackbee.foodpricesurvey) (5,000+ daily records); maintained [**TrackBee Survey Tool**](https://play.google.com/store/apps/details?id=com.trackbee&hl=en_IN) (5K+ downloads); resolved OS/camera permission issues & shipped production hotfixes. |
+| **Software Developer Intern** | `May 2022 – Oct 2022` | Implemented native Android features in Java and supported debugging, testing, and release workflows. |
 
 ---
 
