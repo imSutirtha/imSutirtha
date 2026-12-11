@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 110" width="1200" height="110" role="img" aria-label="Sutirtha Guha Majumder — Footer">
+  <defs>
+    <linearGradient id="fBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050811"/>
+      <stop offset="50%" stop-color="#0A1124"/>
+      <stop offset="100%" stop-color="#060B18"/>
+    </linearGradient>
+    <linearGradient id="fGlass" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7F52FF" stop-opacity="0.22"/>
+      <stop offset="50%" stop-color="#00E5FF" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#30D158" stop-opacity="0.22"/>
+    </linearGradient>
+    <linearGradient id="fRim" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.08"/>
+      <stop offset="50%" stop-color="#7DD3FC" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.08"/>
+    </linearGradient>
+    <clipPath id="fClip">
+      <rect x="0" y="0" width="1200" height="110" rx="18" ry="18"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#fClip)">
+    <rect width="1200" height="110" fill="url(#fBg)"/>
+    <path d="M0 70 C 300 20, 560 105, 900 45 C 1060 18, 1140 50, 1200 38 L 1200 110 L 0 110 Z" fill="url(#fGlass)"/>
+    <path d="M0 70 C 300 20, 560 105, 900 45 C 1060 18, 1140 50, 1200 38" fill="none" stroke="url(#fRim)" stroke-width="1.5"/>
+    <rect x="330" y="26" width="540" height="44" rx="22" fill="#FFFFFF" fill-opacity="0.07" stroke="url(#fRim)" stroke-width="1"/>
+    <text x="600" y="53" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Inter, sans-serif" font-size="15.5" font-weight="600" letter-spacing="0.5" fill="#F1F5F9">
+      ✨ Crafted with Precision · Let's Build Something Impactful Together
+    </text>
+  </g>
+</svg>

@@ -1,11 +1,11 @@
-<!-- Hi-Tech Animated Header Banner -->
+<!-- Apple Liquid Glass & Fluid Obsidian Hero -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:00C9FF&height=210&section=header&text=Sutirtha%20Guha%20Majumder&fontSize=42&fontColor=FFFFFF&fontAlignY=38&desc=Android%20Application%20Developer%20%7C%20Java%20%7C%20REST%20APIs%20%7C%20Spring%20Boot%20%7C%20Flutter%20Enthusiast&descSize=15&descAlignY=60&animation=fadeIn" width="100%" alt="Header Banner" />
+  <img src="assets/hero-liquid-glass.svg" width="100%" alt="Sutirtha Guha Majumder — Liquid Glass Header" />
 </div>
 
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3200&pause=900&color=00E5FF&center=true&vCenter=true&width=760&lines=4%2B+Years+Building+Offline-First+%26+Production+Android+Apps;Java+%E2%80%A2+Android+SDK+%E2%80%A2+REST+APIs+%E2%80%A2+SQLite+%E2%80%A2+Spring+Boot;Shipping+Scalable+Mobile+Solutions+%26+Exploring+Flutter+%2F+Dart;Kolkata%2C+India+%E2%80%A2+Software+Design+Engineer+%40+ResearchRoma+Analytics" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=3200&pause=900&color=00E5FF&center=true&vCenter=true&width=780&lines=4%2B+Years+Building+Offline-First+%26+Production+Android+Apps;Java+%E2%80%A2+Android+SDK+%E2%80%A2+REST+APIs+%E2%80%A2+SQLite+%E2%80%A2+Spring+Boot;Shipping+Scalable+Mobile+Solutions+%26+Exploring+Flutter+%2F+Dart;Kolkata%2C+India+%E2%80%A2+Software+Design+Engineer+%40+ResearchRoma+Analytics" alt="Typing SVG" />
   </a>
 </p>
 
@@ -19,7 +19,7 @@
 
 ---
 
-## ⚡ Executive Summary
+## 🧬 Engineering Profile
 
 > **Software Design Engineer & Android Application Developer** with **4+ years of production experience** architecting, releasing, and maintaining native Android applications for field-data collection, real-time media, and enterprise survey workflows.
 
@@ -82,32 +82,32 @@
 
 ## 🚀 Featured Open Source & GitHub Projects
 
-<table>
+<table width="100%">
   <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/imSutirtha/neo-tv-os-launcher">
-        <img src="https://raw.githubusercontent.com/imSutirtha/neo-tv-os-launcher/master/docs/shots/tv-01-home.png" width="100%" alt="Neo tvOS Launcher Preview" />
+        <img src="assets/projects/neo-tvos-banner.jpg" width="100%" alt="Neo tvOS Banner" />
       </a>
       <h3>📺 <a href="https://github.com/imSutirtha/neo-tv-os-launcher">neo-tv-os-launcher</a></h3>
-      <p><strong>Apple TV-inspired, telemetry-free launcher</strong> for Android TV & Google TV featuring a frosted-glass dock, sub-30ms D-pad response, live weather, and zero background tracking (&lt;5 MB R8 build).</p>
+      <p><strong>Apple TV-inspired, telemetry-free launcher</strong> for Android TV &amp; Google TV with a frosted-glass dock, sub-30ms D-pad response, live weather, and &lt;5 MB R8 build.</p>
       <p><code>Java</code> • <code>Android TV (API 37)</code> • <code>Zero Telemetry</code></p>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/imSutirtha/SpringBoot-Learning---RESTfulAPIs">
-        <img src="assets/projects/springboot-rest-api-banner.jpg" width="100%" alt="Spring Boot RESTful APIs Preview" />
+        <img src="assets/projects/springboot-rest-api-banner.jpg" width="100%" alt="Spring Boot RESTful APIs Banner" />
       </a>
       <h3>⚙️ <a href="https://github.com/imSutirtha/SpringBoot-Learning---RESTfulAPIs">SpringBoot-Learning---RESTfulAPIs</a></h3>
-      <p><strong>Industry-grade REST API</strong> built with Java 23 & Spring Boot 4, showcasing clean Controller-Service-Repository layering, strict PUT/PATCH semantics, DTO validation, and PostgreSQL 18 persistence.</p>
+      <p><strong>Industry-grade REST API</strong> built with Java 23 &amp; Spring Boot 4, showcasing Controller-Service-Repository layering, strict PUT/PATCH semantics, DTO validation, and PostgreSQL 18.</p>
       <p><code>Java 23</code> • <code>Spring Boot 4</code> • <code>PostgreSQL 18</code> • <code>Maven</code></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/imSutirtha/PermissionChecker">
-        <img src="assets/projects/permission-checker-banner.jpg" width="100%" alt="PermissionChecker Android Library Preview" />
+        <img src="assets/projects/permission-checker-banner.jpg" width="100%" alt="PermissionChecker Banner" />
       </a>
       <h3>🔐 <a href="https://github.com/imSutirtha/PermissionChecker">PermissionChecker</a></h3>
-      <p><strong>Lightweight Android library</strong> eliminating runtime permission boilerplate with rationale dialogs, "Don't ask again" detection, app settings redirection, and full callback support.</p>
+      <p><strong>Lightweight Android library</strong> eliminating runtime permission boilerplate with rationale dialogs, "Don't ask again" detection, app settings redirection, and clean callbacks.</p>
       <p>
         <code>Java</code> • <code>Android SDK</code> • <code>MIT</code>
         &nbsp;
@@ -118,10 +118,10 @@
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/imSutirtha/RyzenOfMac-HacktoStack">
-        <img src="https://raw.githubusercontent.com/imSutirtha/RyzenOfMac-HacktoStack/main/assets/banners/hero-banner.png" width="100%" alt="RyzenOfMac-HacktoStack Preview" />
+        <img src="assets/projects/ryzenofmac-banner.jpg" width="100%" alt="RyzenOfMac-HacktoStack Banner" />
       </a>
       <h3>🖥️ <a href="https://github.com/imSutirtha/RyzenOfMac-HacktoStack">RyzenOfMac-HacktoStack</a></h3>
-      <p><strong>GPU-accelerated macOS on AMD Ryzen Windows 11</strong> setup guide & MacPorts dev-stack automation powered by Reims-Go (Metal 3 → Vulkan over QEMU + WHPX) with read-only audit scripts.</p>
+      <p><strong>GPU-accelerated macOS on AMD Ryzen Windows 11</strong> setup guide &amp; MacPorts dev-stack automation powered by Reims-Go (Metal 3 → Vulkan over QEMU + WHPX) with audit scripts.</p>
       <p><code>Shell</code> • <code>PowerShell</code> • <code>MacPorts</code> • <code>QEMU / WHPX</code></p>
     </td>
   </tr>
@@ -142,88 +142,82 @@
 
 ## 🔒 Private & Active Lab Builds
 
-<table>
+<table width="100%">
   <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/imSutirtha/DimiBox">
-        <img src="assets/projects/dimibox-collage.jpg" width="100%" alt="DimiBox Flutter App Collage" />
+        <img src="assets/projects/dimibox-banner.jpg" width="100%" alt="DimiBox Banner" />
       </a>
       <h3>🧰 <a href="https://github.com/imSutirtha/DimiBox">DimiBox</a> <sub><code>Private</code></sub></h3>
-      <p><strong>"The Tools for whatever comes next"</strong> — Offline-first Flutter pocket suite of 46 practical gadgets (calculators, converters, QR generator/scanner, Google ML Kit OCR document scan, PDF workshop, compass/level, SHA-256 hashing) running 100% locally with zero backend.</p>
-      <p><code>Flutter</code> • <code>Dart 3.9</code> • <code>ML Kit OCR</code> • <code>Syncfusion PDF</code> • <code>Sensors</code></p>
+      <p><strong>"The Tools for whatever comes next"</strong> — Offline-first Flutter pocket suite of 46 practical gadgets (calculators, converters, QR tools, ML Kit OCR scan, PDF workshop, compass/level, SHA-256 hash) running 100% locally.</p>
+      <p><code>Flutter</code> • <code>Dart 3.9</code> • <code>ML Kit OCR</code> • <code>Syncfusion PDF</code></p>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/imSutirtha/Nexora">
-        <img src="assets/projects/nexora-home.jpg" width="100%" alt="Nexora Desk Board Preview" />
+        <img src="assets/projects/nexora-banner.jpg" width="100%" alt="Nexora Banner" />
       </a>
       <h3>⚡ <a href="https://github.com/imSutirtha/Nexora">Nexora</a> <sub><code>Private</code></sub></h3>
-      <p><strong>Glassmorphic Command Bridge</strong> — Pairs a Windows Studio (WinUI 3, .NET 10, Kestrel, LibreHardwareMonitor, OBS WebSocket) with an Android Desk Board over USB <code>adb reverse</code> or SHA-256 cert-pinned TLS for live telemetry, OBS control, stream chat, and macro decks.</p>
+      <p><strong>Glassmorphic Command Bridge</strong> — Pairs Windows Studio (WinUI 3, .NET 10, Kestrel, OBS WebSocket) with an Android Desk Board over USB <code>adb</code> or cert-pinned TLS for telemetry, OBS control, and macro decks.</p>
       <p><code>Java (Android)</code> • <code>.NET 10 / WinUI 3</code> • <code>OBS WebSocket</code> • <code>TLS</code></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/imSutirtha/Gallery">
-        <img src="assets/projects/gallery-banner.jpg" width="100%" alt="Gallery AMOLED Android App Preview" />
+        <img src="assets/projects/gallery-banner.jpg" width="100%" alt="Gallery Banner" />
       </a>
       <h3>🖼️ <a href="https://github.com/imSutirtha/Gallery">Gallery</a> <sub><code>Private</code></sub></h3>
-      <p><strong>Offline Media Sovereignty</strong> — Air-gapped, zero-network-permission Android media suite with an AMOLED pitch-black glassmorphic UI, multi-span timeline, 60 FPS ViewPager2 gesture viewer, 30-day recycle vault, and local studio editor.</p>
+      <p><strong>Offline Media Sovereignty</strong> — Air-gapped, zero-network-permission Android media suite with an AMOLED pitch-black glassmorphic UI, 60 FPS ViewPager2 viewer, 30-day recycle vault, and local studio editor.</p>
       <p><code>Java 11</code> • <code>Android SDK 37</code> • <code>Scoped MediaStore</code> • <code>ViewPager2</code></p>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/imSutirtha/Noctune">
-        <img src="assets/projects/noctune-banner.jpg" width="100%" alt="Noctune Android Music Player Banner" />
+        <img src="assets/projects/noctune-banner.jpg" width="100%" alt="Noctune Banner" />
       </a>
       <h3>🎷 <a href="https://github.com/imSutirtha/Noctune">Noctune</a> <sub><code>Private</code></sub></h3>
-      <p><strong>Minimal • Fast • Beautiful</strong> — Modern glassmorphic Android music player powered by an ExoPlayer playback pipeline, background-safe ForegroundService, MediaSession hardware/lock-screen controls, and OEM-resilient MediaStyle notifications.</p>
+      <p><strong>Minimal • Fast • Beautiful</strong> — Modern glassmorphic Android music player powered by ExoPlayer, background-safe ForegroundService, MediaSession lock-screen controls, and OEM-resilient MediaStyle notifications.</p>
       <p><code>Java</code> • <code>ExoPlayer</code> • <code>MediaSession</code> • <code>ForegroundService</code></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <p align="center">
-        <a href="https://github.com/imSutirtha/FPS-2027-R1">
-          <img src="assets/projects/fps-home.jpg" height="230" alt="FPS 2027 R1 Home Screen" />
-        </a>
-      </p>
+      <a href="https://github.com/imSutirtha/FPS-2027-R1">
+        <img src="assets/projects/fps-2027-r1-banner.jpg" width="100%" alt="FPS 2027 R1 Banner" />
+      </a>
       <h3>🍽️ <a href="https://github.com/imSutirtha/FPS-2027-R1">FPS-2027-R1</a> <sub><code>Private</code></sub></h3>
-      <p><strong>Latest Food Price Survey Build</strong> — Native Android 9+ field companion with Bearer-authenticated observer sign-in, seeded SQLite datasets, structured survey blocks, draft persistence, server upload reconciliation, and ZIP backup export.</p>
+      <p><strong>Latest Food Price Survey Build</strong> — Native Android 9+ field companion with Bearer-authenticated observer sign-in, seeded SQLite datasets, draft persistence, upload reconciliation, and ZIP backup export.</p>
       <p><code>Java 17</code> • <code>Android SDK 37</code> • <code>SQLite</code> • <code>Material Symbols</code></p>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/sayan-dev96/form-saathi-android">
-        <img src="assets/projects/form-saathi-banner.jpg" width="100%" alt="Form Saathi Android App Preview" />
+        <img src="assets/projects/form-saathi-banner.jpg" width="100%" alt="Form Saathi Banner" />
       </a>
       <h3>📄 <a href="https://github.com/sayan-dev96/form-saathi-android">Form Saathi</a> <sub><code>Collaborated • Private</code></sub></h3>
-      <p><strong>Accessible Document &amp; Photo Utility</strong> — Offline-first Java Android app built with Material 3 &amp; MVVM for everyday tasks (Passport/Stamp Photo, Compress Photo, Image to PDF, Compress PDF) with Room history and EN/HI/BN localization.</p>
-      <p><code>Java 11</code> • <code>Material 3</code> • <code>Room</code> • <code>PDFBox</code> • <code>UCrop</code> • <code>MVVM</code></p>
+      <p><strong>Accessible Document &amp; Photo Utility</strong> — Offline-first Java Android app built with Material 3 &amp; MVVM for Passport Photo, Image/PDF Compression, and Image-to-PDF with Room history and EN/HI/BN localization.</p>
+      <p><code>Java 11</code> • <code>Material 3</code> • <code>Room</code> • <code>PDFBox</code> • <code>UCrop</code></p>
     </td>
   </tr>
 </table>
 
 ---
 
-## 📊 GitHub Analytics & Milestones
-
-<div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=imSutirtha&theme=tokyonight" width="96%" alt="GitHub Profile Summary" />
-</div>
+## 📊 Sutirtha's GitHub Analytics & Milestones
 
 <table width="100%">
   <tr>
     <td width="50%" align="center" valign="middle">
-      <img src="https://github-readme-stats-fast.vercel.app/api?username=imSutirtha&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true" width="100%" alt="GitHub Stats" />
+      <img src="https://github-readme-stats-fast.vercel.app/api?username=imSutirtha&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&custom_title=Sutirtha%27s+GitHub+Stats" width="100%" alt="Sutirtha's GitHub Stats" />
     </td>
     <td width="50%" align="center" valign="middle">
-      <img src="https://streak-stats.demolab.com/?user=imSutirtha&theme=tokyonight&hide_border=false" width="100%" alt="GitHub Streak" />
+      <img src="https://streak-stats.demolab.com/?user=imSutirtha&theme=tokyonight&hide_border=false" width="100%" alt="Sutirtha's Contribution Streak" />
     </td>
   </tr>
   <tr>
     <td width="50%" align="center" valign="middle">
-      <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=imSutirtha&layout=compact&theme=tokyonight&include_all_commits=true&count_private=true" width="100%" alt="Top Languages" />
+      <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=imSutirtha&layout=compact&theme=tokyonight&include_all_commits=true&count_private=true&custom_title=Sutirtha%27s+Top+Languages" width="100%" alt="Sutirtha's Top Languages" />
     </td>
     <td width="50%" align="center" valign="middle">
-      <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=imSutirtha&theme=tokyonight" width="100%" alt="GitHub Summary Stats" />
+      <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=imSutirtha&theme=tokyonight" width="100%" alt="Top Languages by Commit" />
     </td>
   </tr>
 </table>
@@ -235,7 +229,7 @@
 
 ### ✍️ Random Dev Quote
 <div align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Random Dev Quote" />
+  <img src="https://github-readme-quotes-bay.vercel.app/quote?theme=tokyonight&animation=grow_out_in&layout=default" alt="Random Dev Quote" />
 </div>
 
 ---
@@ -258,7 +252,5 @@
 </p>
 
 <div align="center">
-  <strong>⭐ Let's build something impactful together!</strong>
-  <br /><br />
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:00C9FF&height=100&section=footer" width="100%" alt="Footer Wave" />
+  <img src="assets/footer-liquid-glass.svg" width="100%" alt="Sutirtha Guha Majumder — Footer" />
 </div>

@@ -1,0 +1,150 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Sutirtha Guha Majumder — Android Application Developer | Java | REST APIs | Spring Boot | Flutter Enthusiast">
+  <defs>
+    <!-- Deep Obsidian Backdrop -->
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050811"/>
+      <stop offset="50%" stop-color="#0A1124"/>
+      <stop offset="100%" stop-color="#060B18"/>
+    </linearGradient>
+
+    <!-- Fluid Mesh Orbs -->
+    <radialGradient id="orbCyan" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#00E5FF" stop-opacity="0.55"/>
+      <stop offset="60%" stop-color="#0091EA" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#0091EA" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orbViolet" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#7F52FF" stop-opacity="0.58"/>
+      <stop offset="60%" stop-color="#5E5CE6" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#5E5CE6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orbEmerald" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#30D158" stop-opacity="0.42"/>
+      <stop offset="65%" stop-color="#00BFA5" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#00BFA5" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orbRose" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FF375F" stop-opacity="0.34"/>
+      <stop offset="65%" stop-color="#BF5AF2" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#BF5AF2" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Apple Liquid Glass Fill & Specular Rim -->
+    <linearGradient id="glassFill" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.14"/>
+      <stop offset="45%" stop-color="#A5F3FC" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.04"/>
+    </linearGradient>
+
+    <linearGradient id="glassRim" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.65"/>
+      <stop offset="28%" stop-color="#7DD3FC" stop-opacity="0.35"/>
+      <stop offset="65%" stop-color="#FFFFFF" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#A78BFA" stop-opacity="0.45"/>
+    </linearGradient>
+
+    <linearGradient id="pillFill" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.05"/>
+    </linearGradient>
+
+    <linearGradient id="pillRim" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.48"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.22"/>
+    </linearGradient>
+
+    <linearGradient id="titleSheen" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="55%" stop-color="#E0F7FA"/>
+      <stop offset="100%" stop-color="#93C5FD"/>
+    </linearGradient>
+
+    <filter id="fluidBlur" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="28"/>
+    </filter>
+
+    <filter id="cardShadow" x="-10%" y="-15%" width="120%" height="135%">
+      <feDropShadow dx="0" dy="18" stdDeviation="20" flood-color="#000000" flood-opacity="0.55"/>
+    </filter>
+
+    <clipPath id="canvasClip">
+      <rect x="0" y="0" width="1200" height="320" rx="22" ry="22"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#canvasClip)">
+    <!-- Base Obsidian -->
+    <rect width="1200" height="320" fill="url(#bgGrad)"/>
+
+    <!-- Subtle Micro-Grid -->
+    <g stroke="#FFFFFF" stroke-opacity="0.03" stroke-width="1">
+      <path d="M0 80 H1200 M0 160 H1200 M0 240 H1200"/>
+      <path d="M200 0 V320 M400 0 V320 M600 0 V320 M800 0 V320 M1000 0 V320"/>
+    </g>
+
+    <!-- Drifting Fluid Mesh Blobs -->
+    <g filter="url(#fluidBlur)">
+      <ellipse cx="230" cy="95" rx="260" ry="170" fill="url(#orbViolet)">
+        <animate attributeName="cx" values="230;310;230" dur="14s" repeatCount="indefinite"/>
+        <animate attributeName="cy" values="95;140;95" dur="14s" repeatCount="indefinite"/>
+      </ellipse>
+      <ellipse cx="930" cy="110" rx="290" ry="185" fill="url(#orbCyan)">
+        <animate attributeName="cx" values="930;840;930" dur="16s" repeatCount="indefinite"/>
+        <animate attributeName="cy" values="110;80;110" dur="16s" repeatCount="indefinite"/>
+      </ellipse>
+      <ellipse cx="620" cy="275" rx="260" ry="150" fill="url(#orbEmerald)">
+        <animate attributeName="cx" values="620;700;620" dur="18s" repeatCount="indefinite"/>
+      </ellipse>
+      <ellipse cx="1060" cy="260" rx="190" ry="130" fill="url(#orbRose)">
+        <animate attributeName="cy" values="260;210;260" dur="13s" repeatCount="indefinite"/>
+      </ellipse>
+    </g>
+
+    <!-- Liquid Wave Accent Ribbon -->
+    <path d="M -20 250 C 260 175, 480 310, 760 225 C 970 160, 1110 235, 1220 190 L 1220 330 L -20 330 Z"
+          fill="#00E5FF" fill-opacity="0.06"/>
+    <path d="M -20 265 C 280 205, 520 315, 810 245 C 1000 198, 1120 255, 1220 220"
+          fill="none" stroke="#38BDF8" stroke-opacity="0.22" stroke-width="1.5"/>
+
+    <!-- Center Liquid Glass Panel -->
+    <g filter="url(#cardShadow)">
+      <rect x="64" y="34" width="1072" height="252" rx="28" ry="28" fill="url(#glassFill)" stroke="url(#glassRim)" stroke-width="1.5"/>
+      <!-- Top Specular Catchlight -->
+      <path d="M 102 35.5 H 1098" stroke="#FFFFFF" stroke-opacity="0.45" stroke-width="1" stroke-linecap="round"/>
+    </g>
+
+    <!-- Status Indicator Pill -->
+    <rect x="444" y="56" width="312" height="28" rx="14" fill="url(#pillFill)" stroke="url(#pillRim)" stroke-width="1"/>
+    <circle cx="464" cy="70" r="4.5" fill="#30D158">
+      <animate attributeName="opacity" values="1;0.4;1" dur="2.4s" repeatCount="indefinite"/>
+    </circle>
+    <text x="606" y="74.5" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Inter, sans-serif" font-size="12" font-weight="600" letter-spacing="1.4" fill="#E2E8F0">
+      SOFTWARE DESIGN ENGINEER · KOLKATA
+    </text>
+
+    <!-- Main Name -->
+    <text x="600" y="140" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Inter, sans-serif" font-size="50" font-weight="800" letter-spacing="-0.8" fill="url(#titleSheen)">
+      Sutirtha Guha Majumder
+    </text>
+
+    <!-- Headline -->
+    <text x="600" y="184" text-anchor="middle" font-family="'SF Pro Text', -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="18.5" font-weight="500" letter-spacing="0.4" fill="#CBD5E1">
+      Android Application Developer  ·  Java  ·  REST APIs  ·  Spring Boot  ·  Flutter Enthusiast
+    </text>
+
+    <!-- Glassmorphic Metric Pills -->
+    <g font-family="'SF Pro Text', -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="13" font-weight="600" fill="#F8FAFC">
+      <rect x="208" y="216" width="180" height="36" rx="18" fill="url(#pillFill)" stroke="url(#pillRim)" stroke-width="1"/>
+      <text x="298" y="239" text-anchor="middle">⚡ 4+ Years Experience</text>
+
+      <rect x="408" y="216" width="184" height="36" rx="18" fill="url(#pillFill)" stroke="url(#pillRim)" stroke-width="1"/>
+      <text x="500" y="239" text-anchor="middle">📱 Google Play Shipped</text>
+
+      <rect x="612" y="216" width="188" height="36" rx="18" fill="url(#pillFill)" stroke="url(#pillRim)" stroke-width="1"/>
+      <text x="706" y="239" text-anchor="middle">🛰️ Offline-First Systems</text>
+
+      <rect x="820" y="216" width="172" height="36" rx="18" fill="url(#pillFill)" stroke="url(#pillRim)" stroke-width="1"/>
+      <text x="906" y="239" text-anchor="middle">⚙️ Spring Boot &amp; Cloud</text>
+    </g>
+  </g>
+</svg>
